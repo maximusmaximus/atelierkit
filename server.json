@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.maximusmaximus/atelierkit",
+  "title": "Atelier Kit",
+  "description": "Golden starter template with Remote Streamable HTTP MCP and offline stdio MCP for Atelier apps.",
+  "websiteUrl": "https://maximusmaximus.github.io/atelierkit/",
+  "repository": { "url": "https://github.com/maximusmaximus/atelierkit", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://atelierkit.maxinfeld-artshow.workers.dev/mcp" }]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "atelierkit",
+  "version": "1.0.0",
+  "description": "Golden starter template with Remote Streamable HTTP MCP for Atelier apps.",
+  "mcpServers": {
+    "atelierkit": { "httpUrl": "https://atelierkit.maxinfeld-artshow.workers.dev/mcp", "timeout": 30000 }
+  },
+  "contextFileName": "GEMINI.md"
+}

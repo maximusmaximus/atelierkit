@@ -1,0 +1,8 @@
+{
+  "spec": "maximusmaximus/atelier",
+  "brief": "SPEC.md",
+  "project": "atelierkit",
+  "mcp": "/mcp",
+  "buildModel": "gemini-4-neon-xhigh",
+  "matrixWeek": "2026-W52"
+}

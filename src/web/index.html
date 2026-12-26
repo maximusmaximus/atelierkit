@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Atelier Kit — Golden Starter</title>
+  <link rel="mcp" href="/mcp" />
+  <link rel="alternate" type="text/markdown" href="/llms.txt" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="boot-loader" class="boot-loader" role="status" aria-label="Loading Atelier Kit">
+    <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+      <rect class="logo-tile" x="10" y="10" width="20" height="20" rx="4" />
+      <rect class="logo-tile" x="34" y="10" width="20" height="20" rx="4" />
+      <rect class="logo-tile" x="10" y="34" width="20" height="20" rx="4" />
+      <rect class="logo-tile" x="34" y="34" width="20" height="20" rx="4" />
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <div>
+      <h1>Atelier Kit</h1>
+      <p class="subtitle">Starter template implementing every Atelier SPEC family, including MCP &amp; agent discovery.</p>
+    </div>
+    <div id="pages-banner" class="pages-banner" hidden>
+      Static GitHub Pages demo — cloud sync, pairing &amp; server OG live on Cloudflare Workers.
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="card" aria-labelledby="stage-h">
+      <div class="card-head">
+        <h2 id="stage-h">Stage</h2>
+        <button class="info-btn" type="button" aria-label="About Stage" aria-expanded="false" aria-controls="info-stage">i</button>
+      </div>
+      <div id="info-stage" class="popover" hidden>Preview your current recipe and export a PNG snapshot or share link.</div>
+      <canvas id="stage-canvas" width="800" height="420"></canvas>
+    </section>
+
+    <section class="card" aria-labelledby="controls-h">
+      <div class="card-head">
+        <h2 id="controls-h">Recipe Controls</h2>
+        <button class="info-btn" type="button" aria-label="About Recipe Controls" aria-expanded="false" aria-controls="info-controls">i</button>
+      </div>
+      <div id="info-controls" class="popover" hidden>Changes auto-save locally in IndexedDB and export as portable JSON.</div>
+      <label for="title-input">Title</label>
+      <input id="title-input" type="text" maxlength="80" value="Evening Study" />
+      <label for="seed-input">Seed</label>
+      <input id="seed-input" type="text" maxlength="64" value="atelier-01" />
+      <div class="btn-row">
+        <button id="export-btn" type="button">Export JSON</button>
+        <button id="share-btn" type="button">Copy Share Link</button>
+      </div>
+      <p id="status" role="status" aria-live="polite" class="status"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="/privacy">Privacy &amp; Cookies</a> ·
+    <a href="/terms">Terms</a> ·
+    <a href="/llms.txt">For AI Agents (llms.txt)</a> ·
+    <a href="https://github.com/maximusmaximus/atelier">Atelier Spec</a>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

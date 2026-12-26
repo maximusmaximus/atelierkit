@@ -1,0 +1,8 @@
+# Atelier Kit
+
+Golden template for apps built from https://github.com/maximusmaximus/atelier.
+
+- Offline stdio MCP: `node scripts/mcp-stdio.mjs`
+- Remote MCP endpoint: `/mcp`
+- Discovery card: `/.well-known/mcp.json`
+- Traceability matrix: `docs/TRACEABILITY.md`

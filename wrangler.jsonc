@@ -1,0 +1,47 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "atelierkit",
+  "main": "src/worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/healthz", "/mcp", "/.well-known/*", "/llms.txt", "/s/*", "/og/*", "/api/*", "/ws/*", "/privacy", "/terms"]
+  },
+  "observability": { "enabled": true },
+  "vars": {
+    "APP_NAME": "atelierkit",
+    "APP_TITLE": "Atelier Kit",
+    "SPEC_REPO": "maximusmaximus/atelier",
+    "PAGES_URL": "https://maximusmaximus.github.io/atelierkit/"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "PAIRING_ROOM", "class_name": "PairingRoom" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["PairingRoom"] }
+  ],
+  "env": {
+    "staging": {
+      "name": "atelierkit-staging",
+      "vars": {
+        "APP_NAME": "atelierkit",
+        "APP_TITLE": "Atelier Kit (Staging)",
+        "SPEC_REPO": "maximusmaximus/atelier",
+        "PAGES_URL": "https://maximusmaximus.github.io/atelierkit/"
+      }
+    },
+    "production": {
+      "name": "atelierkit",
+      "vars": {
+        "APP_NAME": "atelierkit",
+        "APP_TITLE": "Atelier Kit",
+        "SPEC_REPO": "maximusmaximus/atelier",
+        "PAGES_URL": "https://maximusmaximus.github.io/atelierkit/"
+      }
+    }
+  }
+}
