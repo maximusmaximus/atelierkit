@@ -41,6 +41,11 @@
         "APP_TITLE": "Atelier Kit",
         "SPEC_REPO": "maximusmaximus/atelier",
         "PAGES_URL": "https://maximusmaximus.github.io/atelierkit/"
+      },
+      "durable_objects": {
+        "bindings": [
+          { "name": "PAIRING_ROOM", "class_name": "PairingRoom" }
+        ]
       }
     }
   }
